@@ -1,5 +1,14 @@
 Divide = lambda No : True if No % 5 == 0 else False
 
-Result = Divide(15)
+def main():
+    no = int(input("Enter number :"))
+    Result = Divide(no)
 
-print(Result)
+    if(Result == True):
+        print("Divisible by 5")
+    else:
+        print("Not Divisible by 5")    
+    
+
+if __name__ == "__main__":
+    main()
